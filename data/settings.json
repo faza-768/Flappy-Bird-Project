@@ -1,0 +1,9 @@
+{
+    "sound_enabled": true,
+    "music_enabled": true,
+    "volume": 0.7,
+    "difficulty": "Normal",
+    "bird_skin": "Sunny Gold",
+    "show_particles": true,
+    "player_name": "Sky Pilot"
+}

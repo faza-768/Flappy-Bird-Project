@@ -1,0 +1,10 @@
+# Core Runtime Dependencies
+pygame>=2.6.0
+numpy>=1.26.0
+
+# Automated Testing (Development)
+pytest>=8.0.0
+
+# Optional: Project Report PDF Generation & Image Utilities
+reportlab>=4.0.0
+pillow>=10.0.0
